@@ -1,0 +1,5 @@
+.box {
+  padding: 20px;
+  box-shadow: 0 0 6px 4px var(--color-primary);
+  border-radius: 20px;
+}
