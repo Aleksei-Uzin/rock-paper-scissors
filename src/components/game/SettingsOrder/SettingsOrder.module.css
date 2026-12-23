@@ -1,0 +1,8 @@
+.orderItem {
+  padding: 8px 0;
+  cursor: grab;
+}
+
+.orderItem:active {
+  cursor: grabbing;
+}

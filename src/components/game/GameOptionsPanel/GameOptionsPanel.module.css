@@ -1,0 +1,33 @@
+.gameItems {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px 20px;
+  margin: 0 auto;
+  padding: 0px 20px;
+  width: 620px;
+  height: 270px;
+  overflow-y: auto;
+  color: var(--color-surface);
+
+  /* 
+  * Styling Scrollbar
+  * https://css-tricks.com/the-current-state-of-styling-scrollbars-in-css/
+  */
+  -ms-overflow-style: auto;
+  scrollbar-color: var(--color-primary) var(--color-surface);
+  scrollbar-width: thin;
+}
+
+.gameItems::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+}
+.gameItems::-webkit-scrollbar-track {
+  background-color: var(--color-surface);
+}
+.gameItems::-webkit-scrollbar-corner {
+  background-color: var(--color-surface);
+}
+.gameItems::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}

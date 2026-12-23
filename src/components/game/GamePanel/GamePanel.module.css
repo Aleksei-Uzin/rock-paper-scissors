@@ -1,0 +1,27 @@
+.gamePanel {
+  box-shadow: none;
+}
+
+.battleSpace {
+  display: flex;
+  justify-content: center;
+  gap: 72px;
+}
+
+.optionBox {
+  width: 200px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.6;
+  background: var(--color-dark);
+}
+
+.vs {
+  padding-right: 0;
+  padding-left: 0;
+  font-size: 36px;
+  font-weight: 700;
+  box-shadow: none;
+  color: var(--color-dark);
+}

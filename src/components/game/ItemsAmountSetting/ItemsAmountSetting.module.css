@@ -1,0 +1,16 @@
+.amountButtonList {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.amountButton {
+  padding: 0;
+  width: 60px;
+  line-height: 1.5;
+}
+
+.amountButton:disabled {
+  background-color: var(--color-geay);
+  cursor: not-allowed;
+}
