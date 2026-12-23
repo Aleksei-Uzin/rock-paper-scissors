@@ -1,0 +1,14 @@
+.mainPanel {
+  transition: margin-right 0.5s;
+}
+
+.panelMoved {
+  margin-right: 480px;
+}
+
+.settingsButton {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 10px 20px;
+}
