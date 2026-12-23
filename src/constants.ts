@@ -11,4 +11,6 @@ export const ITEMS = [
     id: 'scissors',
     name: 'Scissors',
   },
-] as const
+]
+
+export const MIN_NUMBER_OF_ITEMS = 3
