@@ -3,7 +3,8 @@
   top: 20px;
   right: 0;
   width: 0;
-  height: 80%;
+  height: 650px;
+  padding: 0;
   background-color: var(--color-dark);
   overflow-x: hidden;
   z-index: 1;
@@ -15,6 +16,12 @@
   flex-direction: column;
   gap: 40px;
   width: 480px;
+  padding: 20px;
+}
+
+.settingsPanel:not(.panelOpened),
+.settingsPanel:not(.panelOpened) * {
+  white-space: nowrap;
 }
 
 .settingsHeader {

@@ -1,0 +1,7 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  padding: 20px;
+  background: linear-gradient(var(--color-accent-blue), var(--color-surface-secondary));
+  color: var(--color-surface);
+}

@@ -53,14 +53,31 @@ export function gameReducer(state: State, action: Action) {
 
       return produce(state, draftState => {
         draftState.items = updatedItems
-        draftState.phase = 'pending'
         draftState.preparedRound = null
+
+        if (!draftState.error) {
+          draftState.phase = 'pending'
+        }
       })
     }
     case 'validationFailed': {
       return produce(state, draftState => {
         draftState.phase = 'error'
         draftState.error = action.payload.message
+      })
+    }
+    case 'dismissError': {
+      if (!state.error) {
+        return state
+      }
+
+      return produce(state, draftState => {
+        draftState.phase = 'pending'
+        draftState.preparedRound = null
+        draftState.player.item = null
+        draftState.computer.item = null
+        draftState.result = null
+        draftState.error = null
       })
     }
     default: {

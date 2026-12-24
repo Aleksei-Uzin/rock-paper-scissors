@@ -34,6 +34,9 @@ export type Action =
         message: string
       }
     }
+  | {
+      type: 'dismissError'
+    }
 
 export type Dispatch = (action: Action) => void
 

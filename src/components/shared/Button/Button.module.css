@@ -1,3 +1,17 @@
 .button {
+  font-size: 18px;
+  font-weight: 700;
+  background-color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: 12px;
+  color: var(--color-surface);
   cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.button:hover {
+  border-color: var(--color-primary-hover);
+  background-color: var(--color-primary-hover);
 }

@@ -8,6 +8,17 @@
   cursor: grab;
 }
 
+.orderItem::before {
+  display: inline-block;
+  width: 12px;
+  height: 18px;
+  margin-right: 10px;
+  background-image: radial-gradient(circle, currentColor 1.5px, transparent 1.5px);
+  background-size: 6px 6px;
+  content: '';
+  vertical-align: middle;
+}
+
 .orderItem:active {
   cursor: grabbing;
 }
