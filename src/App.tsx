@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { MainPanel, SettingsPanel } from './components'
-import { GameProvider } from './hooks'
+import { GameProvider } from './context'
 
 function App() {
   const [settingsOpen, setSettingsOpen] = useState(false)

@@ -1,16 +1,20 @@
 export const ITEMS = [
   {
-    id: 'rock',
+    id: '001-rock',
     name: 'Rock',
   },
   {
-    id: 'paper',
+    id: '002-paper',
     name: 'Paper',
   },
   {
-    id: 'scissors',
+    id: '003-scissors',
     name: 'Scissors',
   },
 ]
+
+export const GAME_ERRORS = {
+  verificationFailed: 'Computer move verification failed!',
+}
 
 export const MIN_NUMBER_OF_ITEMS = 3
