@@ -1,5 +1,5 @@
 import { Box, Header, List } from '../../shared'
-import { useGameContext } from '../../../hooks'
+import { useGameContext } from '../../../context'
 import styles from './SettingsOrder.module.css'
 
 export function SettingsOrder() {
@@ -50,7 +50,7 @@ export function SettingsOrder() {
   return (
     <Box as="section">
       <Header headerText="Moves and order" type="h3" />
-      <List>{items}</List>
+      <List className={styles.settingsListItems}>{items}</List>
     </Box>
   )
 }

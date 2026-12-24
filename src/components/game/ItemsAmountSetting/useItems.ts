@@ -1,5 +1,5 @@
 import { faker } from '@faker-js/faker'
-import { useGameContext } from '../../../hooks'
+import { useGameContext } from '../../../context'
 import { capitalize } from '../../../utils'
 import { MIN_NUMBER_OF_ITEMS } from '../../../constants'
 

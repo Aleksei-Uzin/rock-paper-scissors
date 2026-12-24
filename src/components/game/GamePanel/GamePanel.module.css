@@ -2,6 +2,21 @@
   box-shadow: none;
 }
 
+.resultContent {
+  height: 40px;
+}
+
+.errorMessage {
+  min-height: 40px;
+  gap: 20px;
+  color: var(--color-danger);
+  font-weight: 700;
+}
+
+.dismissErrorButton {
+  padding: 2px 20px;
+}
+
 .battleSpace {
   display: flex;
   justify-content: center;

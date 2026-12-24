@@ -2,16 +2,14 @@ import { Box } from '../../shared/Box'
 import { Header } from '../../shared/Header'
 import { List } from '../../shared/List'
 import { OptionButton } from '../OptionButton'
-import { useGameContext } from '../../../hooks'
+import { useGameContext } from '../../../context'
 import styles from './GameOptionsPanel.module.css'
 
 export function GameOptionsPanel() {
   const { state } = useGameContext()
   const items = state.items.map(item => (
     <List.Item key={item.id}>
-      <OptionButton item={item} target="player">
-        {item.name}
-      </OptionButton>
+      <OptionButton item={item}>{item.name}</OptionButton>
     </List.Item>
   ))
 

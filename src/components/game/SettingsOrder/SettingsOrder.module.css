@@ -1,3 +1,8 @@
+.settingsListItems {
+  height: 290px;
+  overflow-y: scroll;
+}
+
 .orderItem {
   padding: 8px 0;
   cursor: grab;
